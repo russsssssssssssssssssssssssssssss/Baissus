@@ -1,0 +1,19 @@
+{
+  "name": "baissus",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Baissus: personagem de IA e entretenimento do servidor RUSS (conversa por menção, memória, jogos com moedas virtuais, diversão e fala espontânea opcional)",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning src/index.js",
+    "test": "node --disable-warning=ExperimentalWarning --test \"tests/*.test.js\"",
+    "check": "node --check src/index.js"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "dependencies": {
+    "discord.js": "^14.28.1",
+    "dotenv": "^17.2.3"
+  }
+}
